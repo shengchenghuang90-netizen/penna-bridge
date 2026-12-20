@@ -11,7 +11,7 @@
 ## 直接下載（點擊即下載，不需操作 GitHub）
 
 - **macOS (Apple Silicon)**：[點此直接下載 Penna-Bridge-macOS.dmg](https://github.com/shengchenghuang90-netizen/penna-bridge/releases/latest/download/Penna-Bridge-macOS.dmg)
-- **Windows (x64)**：[點此直接下載 Penna-Bridge-Windows.exe](https://github.com/shengchenghuang90-netizen/penna-bridge/releases/latest/download/Penna-Bridge-Windows.exe)
+- **Windows (x64)**：[點此直接下載 Penna-Bridge-Windows.zip](https://github.com/shengchenghuang90-netizen/penna-bridge/releases/latest/download/Penna-Bridge-Windows.zip)（解壓縮後雙擊 `Penna Bridge.exe` 即可使用）
 
 > 本倉庫僅提供預編譯安裝檔與使用說明，不公開原始碼。
 
